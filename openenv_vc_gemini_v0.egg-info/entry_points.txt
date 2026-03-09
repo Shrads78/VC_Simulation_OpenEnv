@@ -1,0 +1,2 @@
+[console_scripts]
+server = vc_gemini_v0.server.app:main

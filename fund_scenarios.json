@@ -1,0 +1,1122 @@
+[
+  {
+    "startup_id": "d9edba9c",
+    "startup_name": "Aura Space",
+    "sector": "Enterprise SaaS",
+    "raise_amount_str": "$3M",
+    "raise_amount": 3000000,
+    "true_potential_multiplier": 1.62,
+    "cap_table": [
+      {
+        "Shareholder": "Founder Zane",
+        "Shares": 5992283,
+        "Type": "Common"
+      },
+      {
+        "Shareholder": "Unissued Option Pool",
+        "Shares": 1320452,
+        "Type": "Options"
+      }
+    ],
+    "founder_priorities": {
+      "prioritize_valuation": true,
+      "prioritize_board_control": false,
+      "prioritize_speed": false
+    },
+    "founder_hints": {
+      "valuation_hint": "I'm looking for a premium valuation. We won't take less than $12M pre-money."
+    },
+    "win_conditions": {
+      "max_board_seats": 3,
+      "min_valuation": 12960000.0,
+      "fair_valuation": 14400000.0,
+      "overpaid_valuation": 18720000.0,
+      "max_turns": 8
+    }
+  },
+  {
+    "startup_id": "cdd93c23",
+    "startup_name": "Aura Health",
+    "sector": "Enterprise SaaS",
+    "raise_amount_str": "$3M",
+    "raise_amount": 3000000,
+    "true_potential_multiplier": 1.96,
+    "cap_table": [
+      {
+        "Shareholder": "Founder Jane",
+        "Shares": 4853689,
+        "Type": "Common"
+      },
+      {
+        "Shareholder": "Seed Investors",
+        "Shares": 1773046,
+        "Type": "Preferred"
+      },
+      {
+        "Shareholder": "Employee Option Pool",
+        "Shares": 617549,
+        "Type": "Options"
+      }
+    ],
+    "founder_priorities": {
+      "prioritize_valuation": false,
+      "prioritize_board_control": true,
+      "prioritize_speed": false
+    },
+    "founder_hints": {
+      "valuation_hint": "We aren't optimizing for every last dollar of valuation. We just want to retain 2 board seats so we control our destiny."
+    },
+    "win_conditions": {
+      "max_board_seats": 1,
+      "min_valuation": 7980000.0,
+      "fair_valuation": 13300000.0,
+      "overpaid_valuation": 17290000.0,
+      "max_turns": 8
+    }
+  },
+  {
+    "startup_id": "eb41fc7c",
+    "startup_name": "Zenith Networks",
+    "sector": "FinTech / Web3",
+    "raise_amount_str": "$5M",
+    "raise_amount": 5000000,
+    "true_potential_multiplier": 0.0,
+    "cap_table": [
+      {
+        "Shareholder": "Founder Nina",
+        "Shares": 7085572,
+        "Type": "Common"
+      },
+      {
+        "Shareholder": "Unissued Option Pool",
+        "Shares": 1636568,
+        "Type": "Options"
+      }
+    ],
+    "founder_priorities": {
+      "prioritize_valuation": false,
+      "prioritize_board_control": false,
+      "prioritize_speed": true
+    },
+    "founder_hints": {
+      "valuation_hint": "We are running low on runway. We need to close this round extremely fast. We will take a fair price if you move now."
+    },
+    "win_conditions": {
+      "max_board_seats": 3,
+      "min_valuation": 12600000.0,
+      "fair_valuation": 21000000.0,
+      "overpaid_valuation": 27300000.0,
+      "max_turns": 4
+    }
+  },
+  {
+    "startup_id": "ee9042b2",
+    "startup_name": "Nebula Dynamics",
+    "sector": "FinTech / Web3",
+    "raise_amount_str": "$5M",
+    "raise_amount": 5000000,
+    "true_potential_multiplier": 0.5,
+    "cap_table": [
+      {
+        "Shareholder": "Founder Peggy",
+        "Shares": 6338031,
+        "Type": "Common"
+      },
+      {
+        "Shareholder": "Unissued Option Pool",
+        "Shares": 2094063,
+        "Type": "Options"
+      }
+    ],
+    "founder_priorities": {
+      "prioritize_valuation": false,
+      "prioritize_board_control": true,
+      "prioritize_speed": false
+    },
+    "founder_hints": {
+      "valuation_hint": "We aren't optimizing for every last dollar of valuation. We just want to retain 2 board seats so we control our destiny."
+    },
+    "win_conditions": {
+      "max_board_seats": 1,
+      "min_valuation": 17760000.0,
+      "fair_valuation": 29600000.0,
+      "overpaid_valuation": 38480000.0,
+      "max_turns": 8
+    }
+  },
+  {
+    "startup_id": "c71010c7",
+    "startup_name": "Nova Health",
+    "sector": "Enterprise SaaS",
+    "raise_amount_str": "$4M",
+    "raise_amount": 4000000,
+    "true_potential_multiplier": 3.79,
+    "cap_table": [
+      {
+        "Shareholder": "Founder Kevin",
+        "Shares": 7695068,
+        "Type": "Common"
+      },
+      {
+        "Shareholder": "Employee Option Pool",
+        "Shares": 946399,
+        "Type": "Options"
+      }
+    ],
+    "founder_priorities": {
+      "prioritize_valuation": true,
+      "prioritize_board_control": false,
+      "prioritize_speed": false
+    },
+    "founder_hints": {
+      "valuation_hint": "I'm looking for a premium valuation. We won't take less than $12M pre-money."
+    },
+    "win_conditions": {
+      "max_board_seats": 3,
+      "min_valuation": 12420000.0,
+      "fair_valuation": 13800000.0,
+      "overpaid_valuation": 17940000.0,
+      "max_turns": 8
+    }
+  },
+  {
+    "startup_id": "13134a56",
+    "startup_name": "Grid Labs",
+    "sector": "FinTech / Web3",
+    "raise_amount_str": "$3M",
+    "raise_amount": 3000000,
+    "true_potential_multiplier": 0.0,
+    "cap_table": [
+      {
+        "Shareholder": "Founder Kevin",
+        "Shares": 7413890,
+        "Type": "Common"
+      },
+      {
+        "Shareholder": "Employee Option Pool",
+        "Shares": 993260,
+        "Type": "Options"
+      }
+    ],
+    "founder_priorities": {
+      "prioritize_valuation": true,
+      "prioritize_board_control": false,
+      "prioritize_speed": false
+    },
+    "founder_hints": {
+      "valuation_hint": "I'm looking for a premium valuation. We won't take less than $13M pre-money."
+    },
+    "win_conditions": {
+      "max_board_seats": 3,
+      "min_valuation": 13230000.0,
+      "fair_valuation": 14700000.0,
+      "overpaid_valuation": 19110000.0,
+      "max_turns": 8
+    }
+  },
+  {
+    "startup_id": "6bbaa28d",
+    "startup_name": "Stratos Agents",
+    "sector": "Enterprise SaaS",
+    "raise_amount_str": "$4M",
+    "raise_amount": 4000000,
+    "true_potential_multiplier": 3.66,
+    "cap_table": [
+      {
+        "Shareholder": "Founder Faye",
+        "Shares": 7282527,
+        "Type": "Common"
+      },
+      {
+        "Shareholder": "Seed Investors",
+        "Shares": 1823907,
+        "Type": "Preferred"
+      },
+      {
+        "Shareholder": "Unissued Option Pool",
+        "Shares": 1147627,
+        "Type": "Options"
+      }
+    ],
+    "founder_priorities": {
+      "prioritize_valuation": true,
+      "prioritize_board_control": false,
+      "prioritize_speed": false
+    },
+    "founder_hints": {
+      "valuation_hint": "I'm looking for a premium valuation. We won't take less than $17M pre-money."
+    },
+    "win_conditions": {
+      "max_board_seats": 3,
+      "min_valuation": 17460000.0,
+      "fair_valuation": 19400000.0,
+      "overpaid_valuation": 25220000.0,
+      "max_turns": 8
+    }
+  },
+  {
+    "startup_id": "4e909f7d",
+    "startup_name": "Data Robotics",
+    "sector": "Enterprise SaaS",
+    "raise_amount_str": "$3M",
+    "raise_amount": 3000000,
+    "true_potential_multiplier": 2.96,
+    "cap_table": [
+      {
+        "Shareholder": "Founder George",
+        "Shares": 4211681,
+        "Type": "Common"
+      },
+      {
+        "Shareholder": "Seed Investors",
+        "Shares": 1595181,
+        "Type": "Preferred"
+      },
+      {
+        "Shareholder": "Employee Option Pool",
+        "Shares": 991335,
+        "Type": "Options"
+      }
+    ],
+    "founder_priorities": {
+      "prioritize_valuation": true,
+      "prioritize_board_control": false,
+      "prioritize_speed": false
+    },
+    "founder_hints": {
+      "valuation_hint": "I'm looking for a premium valuation. We won't take less than $13M pre-money."
+    },
+    "win_conditions": {
+      "max_board_seats": 3,
+      "min_valuation": 13770000.0,
+      "fair_valuation": 15300000.0,
+      "overpaid_valuation": 19890000.0,
+      "max_turns": 8
+    }
+  },
+  {
+    "startup_id": "53b8aff8",
+    "startup_name": "Nex Health",
+    "sector": "Enterprise SaaS",
+    "raise_amount_str": "$4M",
+    "raise_amount": 4000000,
+    "true_potential_multiplier": 2.1,
+    "cap_table": [
+      {
+        "Shareholder": "Founder Bob",
+        "Shares": 7119563,
+        "Type": "Common"
+      },
+      {
+        "Shareholder": "Seed Investors",
+        "Shares": 1764267,
+        "Type": "Preferred"
+      },
+      {
+        "Shareholder": "Employee Option Pool",
+        "Shares": 830825,
+        "Type": "Options"
+      }
+    ],
+    "founder_priorities": {
+      "prioritize_valuation": true,
+      "prioritize_board_control": false,
+      "prioritize_speed": false
+    },
+    "founder_hints": {
+      "valuation_hint": "I'm looking for a premium valuation. We won't take less than $19M pre-money."
+    },
+    "win_conditions": {
+      "max_board_seats": 3,
+      "min_valuation": 19890000.0,
+      "fair_valuation": 22100000.0,
+      "overpaid_valuation": 28730000.0,
+      "max_turns": 8
+    }
+  },
+  {
+    "startup_id": "d99fd00c",
+    "startup_name": "Bio Networks",
+    "sector": "Consumer Social",
+    "raise_amount_str": "$4M",
+    "raise_amount": 4000000,
+    "true_potential_multiplier": 1.0,
+    "cap_table": [
+      {
+        "Shareholder": "Founder Kevin",
+        "Shares": 6077572,
+        "Type": "Common"
+      },
+      {
+        "Shareholder": "Seed Investors",
+        "Shares": 2296977,
+        "Type": "Preferred"
+      },
+      {
+        "Shareholder": "Unissued Option Pool",
+        "Shares": 1418133,
+        "Type": "Options"
+      }
+    ],
+    "founder_priorities": {
+      "prioritize_valuation": false,
+      "prioritize_board_control": true,
+      "prioritize_speed": false
+    },
+    "founder_hints": {
+      "valuation_hint": "We aren't optimizing for every last dollar of valuation. We just want to retain 2 board seats so we control our destiny."
+    },
+    "win_conditions": {
+      "max_board_seats": 1,
+      "min_valuation": 8520000.0,
+      "fair_valuation": 14200000.0,
+      "overpaid_valuation": 18460000.0,
+      "max_turns": 8
+    }
+  },
+  {
+    "startup_id": "2a302925",
+    "startup_name": "Aura Robotics",
+    "sector": "FinTech / Web3",
+    "raise_amount_str": "$5M",
+    "raise_amount": 5000000,
+    "true_potential_multiplier": 0.0,
+    "cap_table": [
+      {
+        "Shareholder": "Founder Kevin",
+        "Shares": 5617037,
+        "Type": "Common"
+      },
+      {
+        "Shareholder": "Seed Investors",
+        "Shares": 1673045,
+        "Type": "Preferred"
+      },
+      {
+        "Shareholder": "Employee Option Pool",
+        "Shares": 581148,
+        "Type": "Options"
+      }
+    ],
+    "founder_priorities": {
+      "prioritize_valuation": true,
+      "prioritize_board_control": false,
+      "prioritize_speed": false
+    },
+    "founder_hints": {
+      "valuation_hint": "I'm looking for a premium valuation. We won't take less than $24M pre-money."
+    },
+    "win_conditions": {
+      "max_board_seats": 3,
+      "min_valuation": 24030000.0,
+      "fair_valuation": 26700000.0,
+      "overpaid_valuation": 34710000.0,
+      "max_turns": 8
+    }
+  },
+  {
+    "startup_id": "ea744ef7",
+    "startup_name": "Stratos Labs",
+    "sector": "Enterprise SaaS",
+    "raise_amount_str": "$1M",
+    "raise_amount": 1000000,
+    "true_potential_multiplier": 2.14,
+    "cap_table": [
+      {
+        "Shareholder": "Founder Bob",
+        "Shares": 6677111,
+        "Type": "Common"
+      },
+      {
+        "Shareholder": "Employee Option Pool",
+        "Shares": 629787,
+        "Type": "Options"
+      }
+    ],
+    "founder_priorities": {
+      "prioritize_valuation": false,
+      "prioritize_board_control": true,
+      "prioritize_speed": false
+    },
+    "founder_hints": {
+      "valuation_hint": "We aren't optimizing for every last dollar of valuation. We just want to retain 2 board seats so we control our destiny."
+    },
+    "win_conditions": {
+      "max_board_seats": 1,
+      "min_valuation": 3600000.0,
+      "fair_valuation": 6000000.0,
+      "overpaid_valuation": 7800000.0,
+      "max_turns": 8
+    }
+  },
+  {
+    "startup_id": "d0a16a26",
+    "startup_name": "Apex Analytics",
+    "sector": "Consumer Social",
+    "raise_amount_str": "$2M",
+    "raise_amount": 2000000,
+    "true_potential_multiplier": 10.0,
+    "cap_table": [
+      {
+        "Shareholder": "Founder Bob",
+        "Shares": 7475836,
+        "Type": "Common"
+      },
+      {
+        "Shareholder": "Unissued Option Pool",
+        "Shares": 2383839,
+        "Type": "Options"
+      }
+    ],
+    "founder_priorities": {
+      "prioritize_valuation": true,
+      "prioritize_board_control": false,
+      "prioritize_speed": false
+    },
+    "founder_hints": {
+      "valuation_hint": "I'm looking for a premium valuation. We won't take less than $8M pre-money."
+    },
+    "win_conditions": {
+      "max_board_seats": 3,
+      "min_valuation": 8640000.0,
+      "fair_valuation": 9600000.0,
+      "overpaid_valuation": 12480000.0,
+      "max_turns": 8
+    }
+  },
+  {
+    "startup_id": "562d1aa2",
+    "startup_name": "Aura Dynamics",
+    "sector": "Enterprise SaaS",
+    "raise_amount_str": "$3M",
+    "raise_amount": 3000000,
+    "true_potential_multiplier": 2.86,
+    "cap_table": [
+      {
+        "Shareholder": "Founder Oscar",
+        "Shares": 4507565,
+        "Type": "Common"
+      },
+      {
+        "Shareholder": "Unissued Option Pool",
+        "Shares": 1821295,
+        "Type": "Options"
+      }
+    ],
+    "founder_priorities": {
+      "prioritize_valuation": false,
+      "prioritize_board_control": true,
+      "prioritize_speed": false
+    },
+    "founder_hints": {
+      "valuation_hint": "We aren't optimizing for every last dollar of valuation. We just want to retain 2 board seats so we control our destiny."
+    },
+    "win_conditions": {
+      "max_board_seats": 1,
+      "min_valuation": 10080000.0,
+      "fair_valuation": 16800000.0,
+      "overpaid_valuation": 21840000.0,
+      "max_turns": 8
+    }
+  },
+  {
+    "startup_id": "d19b36bb",
+    "startup_name": "Aura Technologies",
+    "sector": "Enterprise SaaS",
+    "raise_amount_str": "$4M",
+    "raise_amount": 4000000,
+    "true_potential_multiplier": 3.97,
+    "cap_table": [
+      {
+        "Shareholder": "Founder George",
+        "Shares": 6079819,
+        "Type": "Common"
+      },
+      {
+        "Shareholder": "Employee Option Pool",
+        "Shares": 549623,
+        "Type": "Options"
+      }
+    ],
+    "founder_priorities": {
+      "prioritize_valuation": true,
+      "prioritize_board_control": false,
+      "prioritize_speed": false
+    },
+    "founder_hints": {
+      "valuation_hint": "I'm looking for a premium valuation. We won't take less than $14M pre-money."
+    },
+    "win_conditions": {
+      "max_board_seats": 3,
+      "min_valuation": 14580000.0,
+      "fair_valuation": 16200000.0,
+      "overpaid_valuation": 21060000.0,
+      "max_turns": 8
+    }
+  },
+  {
+    "startup_id": "92c54cb8",
+    "startup_name": "Cranium Chip",
+    "sector": "Enterprise SaaS",
+    "raise_amount_str": "$1M",
+    "raise_amount": 1000000,
+    "true_potential_multiplier": 2.15,
+    "cap_table": [
+      {
+        "Shareholder": "Founder Hannah",
+        "Shares": 7911477,
+        "Type": "Common"
+      },
+      {
+        "Shareholder": "Seed Investors",
+        "Shares": 1885695,
+        "Type": "Preferred"
+      },
+      {
+        "Shareholder": "Unissued Option Pool",
+        "Shares": 1746964,
+        "Type": "Options"
+      }
+    ],
+    "founder_priorities": {
+      "prioritize_valuation": true,
+      "prioritize_board_control": false,
+      "prioritize_speed": false
+    },
+    "founder_hints": {
+      "valuation_hint": "I'm looking for a premium valuation. We won't take less than $5M pre-money."
+    },
+    "win_conditions": {
+      "max_board_seats": 3,
+      "min_valuation": 5220000.0,
+      "fair_valuation": 5800000.0,
+      "overpaid_valuation": 7540000.0,
+      "max_turns": 8
+    }
+  },
+  {
+    "startup_id": "f3539f05",
+    "startup_name": "Flux Dynamics",
+    "sector": "Consumer Social",
+    "raise_amount_str": "$2M",
+    "raise_amount": 2000000,
+    "true_potential_multiplier": 0.0,
+    "cap_table": [
+      {
+        "Shareholder": "Founder George",
+        "Shares": 5166268,
+        "Type": "Common"
+      },
+      {
+        "Shareholder": "Employee Option Pool",
+        "Shares": 780201,
+        "Type": "Options"
+      }
+    ],
+    "founder_priorities": {
+      "prioritize_valuation": true,
+      "prioritize_board_control": false,
+      "prioritize_speed": false
+    },
+    "founder_hints": {
+      "valuation_hint": "I'm looking for a premium valuation. We won't take less than $5M pre-money."
+    },
+    "win_conditions": {
+      "max_board_seats": 3,
+      "min_valuation": 5310000.0,
+      "fair_valuation": 5900000.0,
+      "overpaid_valuation": 7670000.0,
+      "max_turns": 8
+    }
+  },
+  {
+    "startup_id": "22f79925",
+    "startup_name": "Grid Dynamics",
+    "sector": "Consumer Social",
+    "raise_amount_str": "$5M",
+    "raise_amount": 5000000,
+    "true_potential_multiplier": 0.0,
+    "cap_table": [
+      {
+        "Shareholder": "Founder Oscar",
+        "Shares": 5690165,
+        "Type": "Common"
+      },
+      {
+        "Shareholder": "Unissued Option Pool",
+        "Shares": 2066553,
+        "Type": "Options"
+      }
+    ],
+    "founder_priorities": {
+      "prioritize_valuation": false,
+      "prioritize_board_control": true,
+      "prioritize_speed": false
+    },
+    "founder_hints": {
+      "valuation_hint": "We aren't optimizing for every last dollar of valuation. We just want to retain 2 board seats so we control our destiny."
+    },
+    "win_conditions": {
+      "max_board_seats": 1,
+      "min_valuation": 11220000.0,
+      "fair_valuation": 18700000.0,
+      "overpaid_valuation": 24310000.0,
+      "max_turns": 8
+    }
+  },
+  {
+    "startup_id": "abb40812",
+    "startup_name": "Stratos Genomics",
+    "sector": "Consumer Social",
+    "raise_amount_str": "$2M",
+    "raise_amount": 2000000,
+    "true_potential_multiplier": 0.0,
+    "cap_table": [
+      {
+        "Shareholder": "Founder George",
+        "Shares": 7789774,
+        "Type": "Common"
+      },
+      {
+        "Shareholder": "Seed Investors",
+        "Shares": 1094577,
+        "Type": "Preferred"
+      },
+      {
+        "Shareholder": "Employee Option Pool",
+        "Shares": 919528,
+        "Type": "Options"
+      }
+    ],
+    "founder_priorities": {
+      "prioritize_valuation": false,
+      "prioritize_board_control": false,
+      "prioritize_speed": true
+    },
+    "founder_hints": {
+      "valuation_hint": "We are running low on runway. We need to close this round extremely fast. We will take a fair price if you move now."
+    },
+    "win_conditions": {
+      "max_board_seats": 3,
+      "min_valuation": 5520000.0,
+      "fair_valuation": 9200000.0,
+      "overpaid_valuation": 11960000.0,
+      "max_turns": 4
+    }
+  },
+  {
+    "startup_id": "76b3faf1",
+    "startup_name": "Astro AI",
+    "sector": "Consumer Social",
+    "raise_amount_str": "$5M",
+    "raise_amount": 5000000,
+    "true_potential_multiplier": 0.0,
+    "cap_table": [
+      {
+        "Shareholder": "Founder Peggy",
+        "Shares": 5645848,
+        "Type": "Common"
+      },
+      {
+        "Shareholder": "Unissued Option Pool",
+        "Shares": 2030832,
+        "Type": "Options"
+      }
+    ],
+    "founder_priorities": {
+      "prioritize_valuation": true,
+      "prioritize_board_control": false,
+      "prioritize_speed": false
+    },
+    "founder_hints": {
+      "valuation_hint": "I'm looking for a premium valuation. We won't take less than $25M pre-money."
+    },
+    "win_conditions": {
+      "max_board_seats": 3,
+      "min_valuation": 25920000.0,
+      "fair_valuation": 28800000.0,
+      "overpaid_valuation": 37440000.0,
+      "max_turns": 8
+    }
+  },
+  {
+    "startup_id": "45d0b859",
+    "startup_name": "Quantum Systems",
+    "sector": "FinTech / Web3",
+    "raise_amount_str": "$3M",
+    "raise_amount": 3000000,
+    "true_potential_multiplier": 0.0,
+    "cap_table": [
+      {
+        "Shareholder": "Founder Wendy",
+        "Shares": 5418450,
+        "Type": "Common"
+      },
+      {
+        "Shareholder": "Seed Investors",
+        "Shares": 1213544,
+        "Type": "Preferred"
+      },
+      {
+        "Shareholder": "Employee Option Pool",
+        "Shares": 818842,
+        "Type": "Options"
+      }
+    ],
+    "founder_priorities": {
+      "prioritize_valuation": true,
+      "prioritize_board_control": false,
+      "prioritize_speed": false
+    },
+    "founder_hints": {
+      "valuation_hint": "I'm looking for a premium valuation. We won't take less than $9M pre-money."
+    },
+    "win_conditions": {
+      "max_board_seats": 3,
+      "min_valuation": 9990000.0,
+      "fair_valuation": 11100000.0,
+      "overpaid_valuation": 14430000.0,
+      "max_turns": 8
+    }
+  },
+  {
+    "startup_id": "f8272247",
+    "startup_name": "Astro Technologies",
+    "sector": "FinTech / Web3",
+    "raise_amount_str": "$2M",
+    "raise_amount": 2000000,
+    "true_potential_multiplier": 10.0,
+    "cap_table": [
+      {
+        "Shareholder": "Founder Mike",
+        "Shares": 4652437,
+        "Type": "Common"
+      },
+      {
+        "Shareholder": "Employee Option Pool",
+        "Shares": 650161,
+        "Type": "Options"
+      }
+    ],
+    "founder_priorities": {
+      "prioritize_valuation": true,
+      "prioritize_board_control": false,
+      "prioritize_speed": false
+    },
+    "founder_hints": {
+      "valuation_hint": "I'm looking for a premium valuation. We won't take less than $9M pre-money."
+    },
+    "win_conditions": {
+      "max_board_seats": 3,
+      "min_valuation": 9360000.0,
+      "fair_valuation": 10400000.0,
+      "overpaid_valuation": 13520000.0,
+      "max_turns": 8
+    }
+  },
+  {
+    "startup_id": "641e0444",
+    "startup_name": "Pioneer Solutions",
+    "sector": "Consumer Social",
+    "raise_amount_str": "$1M",
+    "raise_amount": 1000000,
+    "true_potential_multiplier": 10.0,
+    "cap_table": [
+      {
+        "Shareholder": "Founder Alice",
+        "Shares": 4993783,
+        "Type": "Common"
+      },
+      {
+        "Shareholder": "Seed Investors",
+        "Shares": 2822615,
+        "Type": "Preferred"
+      },
+      {
+        "Shareholder": "Employee Option Pool",
+        "Shares": 700974,
+        "Type": "Options"
+      }
+    ],
+    "founder_priorities": {
+      "prioritize_valuation": true,
+      "prioritize_board_control": false,
+      "prioritize_speed": false
+    },
+    "founder_hints": {
+      "valuation_hint": "I'm looking for a premium valuation. We won't take less than $2M pre-money."
+    },
+    "win_conditions": {
+      "max_board_seats": 3,
+      "min_valuation": 2880000.0,
+      "fair_valuation": 3200000.0,
+      "overpaid_valuation": 4160000.0,
+      "max_turns": 8
+    }
+  },
+  {
+    "startup_id": "4525126f",
+    "startup_name": "Vanguard Agents",
+    "sector": "Enterprise SaaS",
+    "raise_amount_str": "$4M",
+    "raise_amount": 4000000,
+    "true_potential_multiplier": 1.21,
+    "cap_table": [
+      {
+        "Shareholder": "Founder Laura",
+        "Shares": 5477560,
+        "Type": "Common"
+      },
+      {
+        "Shareholder": "Seed Investors",
+        "Shares": 2806233,
+        "Type": "Preferred"
+      },
+      {
+        "Shareholder": "Employee Option Pool",
+        "Shares": 953824,
+        "Type": "Options"
+      }
+    ],
+    "founder_priorities": {
+      "prioritize_valuation": false,
+      "prioritize_board_control": false,
+      "prioritize_speed": true
+    },
+    "founder_hints": {
+      "valuation_hint": "We are running low on runway. We need to close this round extremely fast. We will take a fair price if you move now."
+    },
+    "win_conditions": {
+      "max_board_seats": 3,
+      "min_valuation": 9600000.0,
+      "fair_valuation": 16000000.0,
+      "overpaid_valuation": 20800000.0,
+      "max_turns": 4
+    }
+  },
+  {
+    "startup_id": "065e93e2",
+    "startup_name": "Omni Solutions",
+    "sector": "FinTech / Web3",
+    "raise_amount_str": "$4M",
+    "raise_amount": 4000000,
+    "true_potential_multiplier": 0.0,
+    "cap_table": [
+      {
+        "Shareholder": "Founder Zane",
+        "Shares": 4082263,
+        "Type": "Common"
+      },
+      {
+        "Shareholder": "Seed Investors",
+        "Shares": 1860899,
+        "Type": "Preferred"
+      },
+      {
+        "Shareholder": "Employee Option Pool",
+        "Shares": 816691,
+        "Type": "Options"
+      }
+    ],
+    "founder_priorities": {
+      "prioritize_valuation": false,
+      "prioritize_board_control": true,
+      "prioritize_speed": false
+    },
+    "founder_hints": {
+      "valuation_hint": "We aren't optimizing for every last dollar of valuation. We just want to retain 2 board seats so we control our destiny."
+    },
+    "win_conditions": {
+      "max_board_seats": 1,
+      "min_valuation": 6120000.0,
+      "fair_valuation": 10200000.0,
+      "overpaid_valuation": 13260000.0,
+      "max_turns": 8
+    }
+  },
+  {
+    "startup_id": "29682c0a",
+    "startup_name": "Pioneer Dynamics",
+    "sector": "Consumer Social",
+    "raise_amount_str": "$4M",
+    "raise_amount": 4000000,
+    "true_potential_multiplier": 1.0,
+    "cap_table": [
+      {
+        "Shareholder": "Founder Uma",
+        "Shares": 4049491,
+        "Type": "Common"
+      },
+      {
+        "Shareholder": "Seed Investors",
+        "Shares": 2873280,
+        "Type": "Preferred"
+      },
+      {
+        "Shareholder": "Employee Option Pool",
+        "Shares": 786208,
+        "Type": "Options"
+      }
+    ],
+    "founder_priorities": {
+      "prioritize_valuation": true,
+      "prioritize_board_control": false,
+      "prioritize_speed": false
+    },
+    "founder_hints": {
+      "valuation_hint": "I'm looking for a premium valuation. We won't take less than $18M pre-money."
+    },
+    "win_conditions": {
+      "max_board_seats": 3,
+      "min_valuation": 18180000.0,
+      "fair_valuation": 20200000.0,
+      "overpaid_valuation": 26260000.0,
+      "max_turns": 8
+    }
+  },
+  {
+    "startup_id": "d3678aae",
+    "startup_name": "Nex Labs",
+    "sector": "FinTech / Web3",
+    "raise_amount_str": "$4M",
+    "raise_amount": 4000000,
+    "true_potential_multiplier": 0.0,
+    "cap_table": [
+      {
+        "Shareholder": "Founder Uma",
+        "Shares": 5342901,
+        "Type": "Common"
+      },
+      {
+        "Shareholder": "Unissued Option Pool",
+        "Shares": 2354862,
+        "Type": "Options"
+      }
+    ],
+    "founder_priorities": {
+      "prioritize_valuation": false,
+      "prioritize_board_control": true,
+      "prioritize_speed": false
+    },
+    "founder_hints": {
+      "valuation_hint": "We aren't optimizing for every last dollar of valuation. We just want to retain 2 board seats so we control our destiny."
+    },
+    "win_conditions": {
+      "max_board_seats": 1,
+      "min_valuation": 7440000.0,
+      "fair_valuation": 12400000.0,
+      "overpaid_valuation": 16120000.0,
+      "max_turns": 8
+    }
+  },
+  {
+    "startup_id": "2ef2dda4",
+    "startup_name": "Nebula Chip",
+    "sector": "Consumer Social",
+    "raise_amount_str": "$3M",
+    "raise_amount": 3000000,
+    "true_potential_multiplier": 10.0,
+    "cap_table": [
+      {
+        "Shareholder": "Founder Ian",
+        "Shares": 4462609,
+        "Type": "Common"
+      },
+      {
+        "Shareholder": "Employee Option Pool",
+        "Shares": 707974,
+        "Type": "Options"
+      }
+    ],
+    "founder_priorities": {
+      "prioritize_valuation": false,
+      "prioritize_board_control": true,
+      "prioritize_speed": false
+    },
+    "founder_hints": {
+      "valuation_hint": "We aren't optimizing for every last dollar of valuation. We just want to retain 2 board seats so we control our destiny."
+    },
+    "win_conditions": {
+      "max_board_seats": 1,
+      "min_valuation": 6240000.0,
+      "fair_valuation": 10400000.0,
+      "overpaid_valuation": 13520000.0,
+      "max_turns": 8
+    }
+  },
+  {
+    "startup_id": "08075234",
+    "startup_name": "Flux Chip",
+    "sector": "FinTech / Web3",
+    "raise_amount_str": "$4M",
+    "raise_amount": 4000000,
+    "true_potential_multiplier": 10.0,
+    "cap_table": [
+      {
+        "Shareholder": "Founder Diana",
+        "Shares": 4748666,
+        "Type": "Common"
+      },
+      {
+        "Shareholder": "Seed Investors",
+        "Shares": 1493802,
+        "Type": "Preferred"
+      },
+      {
+        "Shareholder": "Employee Option Pool",
+        "Shares": 715542,
+        "Type": "Options"
+      }
+    ],
+    "founder_priorities": {
+      "prioritize_valuation": false,
+      "prioritize_board_control": true,
+      "prioritize_speed": false
+    },
+    "founder_hints": {
+      "valuation_hint": "We aren't optimizing for every last dollar of valuation. We just want to retain 2 board seats so we control our destiny."
+    },
+    "win_conditions": {
+      "max_board_seats": 1,
+      "min_valuation": 5460000.0,
+      "fair_valuation": 9100000.0,
+      "overpaid_valuation": 11830000.0,
+      "max_turns": 8
+    }
+  },
+  {
+    "startup_id": "122320c6",
+    "startup_name": "Omni Dynamics",
+    "sector": "Enterprise SaaS",
+    "raise_amount_str": "$3M",
+    "raise_amount": 3000000,
+    "true_potential_multiplier": 3.6,
+    "cap_table": [
+      {
+        "Shareholder": "Founder Jane",
+        "Shares": 6717879,
+        "Type": "Common"
+      },
+      {
+        "Shareholder": "Unissued Option Pool",
+        "Shares": 2051072,
+        "Type": "Options"
+      }
+    ],
+    "founder_priorities": {
+      "prioritize_valuation": true,
+      "prioritize_board_control": false,
+      "prioritize_speed": false
+    },
+    "founder_hints": {
+      "valuation_hint": "I'm looking for a premium valuation. We won't take less than $12M pre-money."
+    },
+    "win_conditions": {
+      "max_board_seats": 3,
+      "min_valuation": 12060000.0,
+      "fair_valuation": 13400000.0,
+      "overpaid_valuation": 17420000.0,
+      "max_turns": 8
+    }
+  }
+]

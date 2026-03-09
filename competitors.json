@@ -1,0 +1,38 @@
+[
+  {
+    "id": "sequoia_bot",
+    "name": "Sequoia Capital",
+    "speed_modifier": 0.9,
+    "valuation_cap": 1.5,
+    "primary_sectors": [
+      "Enterprise SaaS"
+    ],
+    "secondary_sectors": [
+      "Consumer Social"
+    ]
+  },
+  {
+    "id": "a16z_bot",
+    "name": "Andreessen Horowitz",
+    "speed_modifier": 0.8,
+    "valuation_cap": 2.0,
+    "primary_sectors": [
+      "FinTech / Web3"
+    ],
+    "secondary_sectors": [
+      "Enterprise SaaS"
+    ]
+  },
+  {
+    "id": "benchmark_bot",
+    "name": "Benchmark",
+    "speed_modifier": 1.5,
+    "valuation_cap": 1.1,
+    "primary_sectors": [
+      "Consumer Social"
+    ],
+    "secondary_sectors": [
+      "FinTech / Web3"
+    ]
+  }
+]
